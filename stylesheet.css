@@ -419,6 +419,213 @@ body {
     color: #d0d8e4;
 }
 
+/* Projects Section */
+.projects {
+    width: 100%;
+    min-height: 100vh;
+    padding: 120px 80px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.projects-heading {
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 60px;
+    text-align: center;
+}
+
+.projects-heading span {
+    color: #00e5ff;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    width: 100%;
+    max-width: 1200px;
+}
+
+.project-card {
+    background: rgba(26, 58, 90, 0.3);
+    border-radius: 14px;
+    padding: 20px 20px 30px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.4);
+    border: 2px solid rgba(0, 229, 255, 0.3);
+    transition: all 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    border-color: #00e5ff;
+    box-shadow: 0 0 30px rgba(0, 229, 255, 0.5);
+}
+
+.project-thumb {
+    width: 100%;
+    height: 180px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.project-thumb::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.6), transparent);
+}
+
+.project-thumb-1 {
+    background: linear-gradient(135deg, #00e676, #00e5ff);
+}
+
+.project-thumb-2 {
+    background: linear-gradient(135deg, #3f51b5, #00e5ff);
+}
+
+.project-thumb-3 {
+    background: linear-gradient(135deg, #ffb300, #00e5ff);
+}
+
+.project-card h3 {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.project-card p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #d0d8e4;
+}
+
+/* Contact Section */
+.contact {
+    width: 100%;
+    min-height: 100vh;
+    padding: 120px 80px;
+    display: flex;
+    justify-content: space-between;
+    gap: 60px;
+    align-items: flex-start;
+}
+
+.contact-heading {
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.contact-heading span {
+    color: #00e5ff;
+}
+
+.contact-subtitle {
+    font-size: 18px;
+    font-weight: 500;
+    color: #00e5ff;
+    margin-bottom: 20px;
+}
+
+.contact-text {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #d0d8e4;
+    max-width: 520px;
+    margin-bottom: 30px;
+}
+
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.contact-info-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 15px;
+    color: #d0d8e4;
+}
+
+.contact-icon {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: rgba(0, 229, 255, 0.15);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #00e5ff;
+    font-size: 16px;
+}
+
+.contact-form {
+    flex: 1;
+    max-width: 520px;
+    background: rgba(10, 20, 40, 0.8);
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(0, 229, 255, 0.2);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-input {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    background: rgba(5, 10, 20, 0.9);
+    color: #fff;
+    font-size: 14px;
+    outline: none;
+    transition: border 0.2s ease, box-shadow 0.2s ease;
+}
+
+.contact-input::placeholder {
+    color: #7c8799;
+}
+
+.contact-input:focus {
+    border-color: #00e5ff;
+    box-shadow: 0 0 0 1px rgba(0, 229, 255, 0.5);
+}
+
+.contact-textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.contact-button {
+    margin-top: 5px;
+    padding: 14px;
+    border-radius: 999px;
+    border: none;
+    background: linear-gradient(90deg, #00e676, #00e5ff);
+    color: #020611;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 0 25px rgba(0, 229, 255, 0.6);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+.contact-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 35px rgba(0, 229, 255, 0.8);
+    filter: brightness(1.05);
+}
+
 /* Skills Section */
 .skills {
     width: 100%;
@@ -621,6 +828,20 @@ html {
 
     .services-box {
         padding: 30px 20px;
+    }
+
+    .projects {
+        padding: 120px 20px 40px;
+    }
+
+    .projects-heading {
+        font-size: 36px;
+        margin-bottom: 40px;
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
     }
 
     .skills {
